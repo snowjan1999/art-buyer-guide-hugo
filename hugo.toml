@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Art Fraud Check"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Forgers recycle photographs and portraits. A quick check can raise a flag."
